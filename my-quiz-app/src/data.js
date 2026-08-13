@@ -1,65 +1,65 @@
 const data = [
   {
     question: "What does CSS stand for?",
-    incorrectAnswers: [
+    incorrect_answers: [
       "Computer Style Sheets",
       "Creative Style Sheets",
       "Colorful Style Sheets",
     ],
-    correctAnswer: "Cascading Style Sheets",
+    correct_answer: "Cascading Style Sheets",
   },
 
   {
     question:
       "Where in an HTML document is the correct place to refer to an external style sheet?",
-    incorrectAnswers: [
+    incorrect_answers: [
       "In the <body> section",
       "At the end of the document",
       "You can't refer to an external style sheet",
     ],
-    correctAnswer: "In the <head> section",
+    correct_answer: "In the <head> section",
   },
   {
     question: "Which HTML tag is used to define an internal style sheet?",
-    incorrectAnswers: ["<script>", "<headStyle>", "<css>"],
+    incorrect_answers: ["<script>", "<headStyle>", "<css>"],
     correctAnswer: "<style>",
   },
   {
     question: "Which HTML attribute is used to define inline styles?",
-    incorrectAnswers: ["class", "font", "styles"],
-    correctAnswer: "style",
+    incorrect_answers: ["class", "font", "styles"],
+    correct_answer: "style",
   },
   {
     question: "Which is the correct CSS syntax?",
-    incorrectAnswers: [
+    incorrect_answers: [
       "{body:color=black;}",
       "{body;color:black;}",
       "body:color=black;",
     ],
-    correctAnswer: "body {color: black;}",
+    correct_answer: "body {color: black;}",
   },
   {
     question: "How do you insert a comment in a CSS file?",
-    incorrectAnswers: [
+    incorrect_answers: [
       "' this is a comment",
       "// this is a comment",
       "// this is a comment //",
     ],
-    correctAnswer: "/* this is a comment */",
+    correct_answer: "/* this is a comment */",
   },
   {
     question: "Which property is used to change the background color?",
-    incorrectAnswers: ["color", "bgcolor", "bgColor"],
-    correctAnswer: "background-color",
+    incorrect_answers: ["color", "bgcolor", "bgColor"],
+    correct_answer: "background-color",
   },
   {
     question: "How do you add a background color for all <h1> elements?",
-    incorrectAnswers: [
+    incorrect_answers: [
       "all.h1 {background-color:#FFFFFF;}",
       "h1.setAll {background-color:#FFFFFF;}",
       "h1.all {background-color:#FFFFFF;}",
     ],
-    correctAnswer: "h1 {background-color:#FFFFFF;}",
+    correct_answer: "h1 {background-color:#FFFFFF;}",
   },
 ];
 

@@ -1,7 +1,7 @@
 import { useContext, useEffect } from "react";
 import Question from "./Question";
 import { QuizContext } from "../contexts/quiz";
-import questionsBank from "../data";
+//import questionsBank from "../data";
 
 const Quiz = () => {
   const [quizState, dispatch] = useContext(QuizContext);
@@ -23,8 +23,8 @@ const Quiz = () => {
           )
         .then((data) => {
           console.log("my api data", data);
-          //dispatch({ type: "LOADED_QUESTIONS", payload: data });
-          dispatch({ type: "LOADED_QUESTIONS", payload: questionsBank });
+          dispatch({ type: "LOADED_QUESTIONS", payload: data });
+          //dispatch({ type: "LOADED_QUESTIONS", payload: questionsBank });
         })
         .catch((err) => {
           console.log("err", err.message);

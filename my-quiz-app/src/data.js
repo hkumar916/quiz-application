@@ -22,7 +22,7 @@ const data = [
   {
     question: "Which HTML tag is used to define an internal style sheet?",
     incorrect_answers: ["<script>", "<headStyle>", "<css>"],
-    correctAnswer: "<style>",
+    correct_answer: "<style>",
   },
   {
     question: "Which HTML attribute is used to define inline styles?",

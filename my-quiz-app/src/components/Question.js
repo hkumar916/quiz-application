@@ -15,7 +15,7 @@ const Question = () => {
             key={index}
             index={index}
             currentAnswer={quizState.currentAnswer}
-            correctAnswer={currentQuestion.correctAnswer}
+            correctAnswer={currentQuestion.correct_answer}
             onSelectAnswer={(answerText) =>
               dispatch({ type: "SELECT_ANSWER", payload: answerText })
             }

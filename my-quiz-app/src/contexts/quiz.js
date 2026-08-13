@@ -35,7 +35,7 @@ const reducer = (state, action) => {
   if (action.type === "SELECT_ANSWER") {
       const correctAnswersCount =
         action.payload ===
-        state.questions[state.currentQuestionIndex].correctAnswer
+        state.questions[state.currentQuestionIndex].correct_answer
           ? state.correctAnswersCount + 1
           : state.correctAnswersCount;
       return {
